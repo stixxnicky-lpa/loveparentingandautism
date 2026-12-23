@@ -47,4 +47,4 @@ The world is built for neurotypical brains. A little patience and plain communic
 
 ---
 
-*Nicky Stixx is the author of [Love, Parenting & Autism](https://www.amazon.co.uk/Love-Parenting-Autism-perspective-mother/dp/B0GN7ZH59Z?linkCode=ll2&tag=loveparenti0f-21&linkId=e1240bcdc089bdf5a27858dbca626929&ref_=as_li_ss_tl) — available in paperback and Kindle on Amazon.*
+*Nicky Stixx is the author of [Love, Parenting & Autism](https://www.amazon.co.uk/dp/B0GN7ZH59Z) — available in paperback and Kindle on Amazon.*

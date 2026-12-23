@@ -36,7 +36,7 @@ The first thing to know about children's ear defenders is that they have to *act
 
 They're designed specifically for children aged 3–16, they reduce noise by around 23dB, and crucially — they're padded in a way that doesn't feel punishing. They come in a brilliant range of colours from neutral to properly exciting, which matters when you're trying to get a kid to actually wear something. We've got a fan of the blue ones in this house. The Moto GP and Formula One editions exist and I'm not saying that was a deliberate purchase for a particular interest but... it was.
 
-👉 **Alpine Muffy Kids Ear Defenders — [UK](https://www.amazon.co.uk/Alpine-Muffy-Kids-Defenders-Noise-canceling/dp/B08JZ21818?dib=eyJ2IjoiMSJ9.pEZfm7ki9cTpdxNOg5AqY1yy3VEcejgwvqTGlwhOIEekmbmxeP-HZfMq6YiGzBqkzT4DrOHZEybLENftoFK5X6gcQzzEpVPJNuKJ3m8ypNlBcCqqqGS_iPVdqvz5ATkW9-ftM8XjL_685DHQ8YLsTAaRUKd7CSU3hjTSa0rnnSq3Efv_UJATML0rzuvV6TEGVIFlVUgqeIXG_I4A4E3M-6NoY37RUAOF9Mm569z3l6pg7eEBhXKVXxB1QgKSze5WULQ51MG1WApp6rDv4d9c08o-XuFrceHOgpOMtM1j8UU.ZsGd3sabuqIpFCRd6ieVq6BN6kijfmFJqCMZpyG1uFM&dib_tag=se&keywords=Alpine%2BMuffy%2BKids%2BEar%2BDefenders&qid=1780916427&sr=8-1-spons&aref=9cU4yEkiZ4&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=loveparenti0f-21&linkId=899afd937e4272321e6e4b32aeb911ae&ref_=as_li_ss_tl) | [ES](https://www.amazon.es/Alpine-Muffy-Protectors-Children-Years/dp/B08JZ21818?crid=2ODIXXYH1WPWA&dib=eyJ2IjoiMSJ9.pEZfm7ki9cTpdxNOg5AqY1yy3VEcejgwvqTGlwhOIEdyL-6xhgCV3sQBzUEpxa8jT8SnuaOcvx9mKOoRmUFLiKU0_LrN4a2qMOX2FsulANh_MgQGLK7pI0gsonZLh6jtzHcjLpVw2XN24nSaNOt-xZb0xyBLeL8brp5fJRPe0El38-1IfwNTQdn2OsizejqDsgU009ZE9gsemX9PF-aLEgxIfg6dSb3svcjBoZYtwjGrlUaNusu0shZZqj4nLYcphOEaz3DY1lotAY3_hUD1ACHLNsOxUbE0toMMKIR-ap0.Uk8f28mh6Y1hxVfBmOUySo1f_rjL4tIlGuyoca4qyQQ&dib_tag=se&keywords=Alpine%2BMuffy%2BKids%2BEar%2BDefenders&qid=1780916361&sprefix=alpine%2Bmuffy%2Bkids%2Bear%2Bdefenders%2Caps%2C193&sr=8-1-spons&aref=29xS6ObR5g&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=loveparenti00-21&linkId=fba56c6328e492e7189f107afaf3ea96&ref_=as_li_ss_tl)**
+👉 **Alpine Muffy Kids Ear Defenders**
 
 *(Available in Blue, Pink, Green, Yellow, Mint, Purple, Black, Moto GP, Formula One — yes, really.)*
 
@@ -50,7 +50,7 @@ Enter Loop earplugs. The kids' version (Loop Engage Kids, designed for ages 6–
 
 My son, for the record, has gone through a phase of each. Currently we are in a Loop phase. He wears them at school during particularly noisy lessons and describes them as "just... quieter." I will take that review.
 
-👉 **Loop Engage Kids Earplugs — [UK](https://www.amazon.co.uk/Loop-Engage-Kids-Plugs-6-12yrs/dp/B0DBLYRDM6?crid=29ZHBMOKX42RJ&dib=eyJ2IjoiMSJ9.Sa2n_wVf4e7YY46tQUK2rnWJGqTtRh3axkYM1M9OqpKgYMO-pF9b-EC0aIw8lH_89eWl83VUE1Kx7o4u1E_2SjZhXEbPFcds0s5W28xa9uG9Lfy8S06imaFMYnk6W8urLlK2wrCWiMCrQJnkLQ_zMQDQyiP1gl0UnqOFYflUCVZaaVXE0Ro7R4eRACmP12ELgaOA3bCMfV0OpC_376AXdGX0dpLBpCNlvMLwq2yiTscVnQguHhPOWunOwYJuoOJe5eh5dNhkoc-MElUcqzjk-G44kKGm9PB3uxRS-xmenYE.Iqn3ppckAduoRfM6k1CqWfPIlQXWDvYAdnaPjCX2qMs&dib_tag=se&keywords=Loop%2BEngage%2BKids%2B2%2BEar%2BPlugs%2B%286-12yrs%29&qid=1781090259&sprefix=loop%2Bengage%2Bkids%2B2%2Bear%2Bplugs%2B6-12yrs%2B%2Caps%2C136&sr=8-1-spons&aref=QIZuojTUea&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=loveparenti0f-21&linkId=935a4c6a9be5b3ae2760cefac107c87b&ref_=as_li_ss_tl) | [ES](https://www.amazon.es/Loop-Engage-Kids-Earplugs-Years/dp/B0DBLYRDM6?crid=3GAGZWCY475W&dib=eyJ2IjoiMSJ9.Sa2n_wVf4e7YY46tQUK2rt4_jRSABmtIRRGxy8lnDh91KAq3EbZq0wBWanGvUwys6P6OZYg6DBpcCHha_wBTjN28NwfNJ4bvVTW2AuXN7nFu2YsoBKORtH5dCy4X8qn96McgCZLgTr5_9rmFAsmk96EmnpndenPD-6_Xx-mzIlCHAxyr4yCuQ8mD61Cqdah5Kjz2Sg2CR3eoprmB2oDGql57h_tODaeCsoUo3Z5pLql9pixz7C2mr6yqkFvs9edx-ued_1Ml9hpnjyqTHx5-4RXvO0EGC2pmel8cE9tXN60._JUwCyDbNP6M8HOQghoz_m2H2v4DCO8XVgAYhhc2Bi8&dib_tag=se&keywords=Loop%2BEngage%2BKids%2B2%2BEar%2BPlugs%2B%286-12yrs%29&qid=1781091620&sprefix=loop%2Bengage%2Bkids%2B2%2Bear%2Bplugs%2B6-12yrs%2B%2Caps%2C111&sr=8-1-spons&aref=Ibb8EbWeId&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=loveparenti00-21&linkId=8b2506ea934dbcf58fd309f512f1cc74&ref_=as_li_ss_tl)**
+👉 **Loop Engage Kids Earplugs**
 
 *(Also available in Pink and Orange — which, again, matters for buy-in.)*
 
@@ -64,7 +64,7 @@ The Sony WF-1000XM5 earbuds are not a bargain. They are a significant purchase. 
 
 If you're shopping for an autistic adult (or yourself, or an autistic partner who will not choose these for themselves because that would require sustained focus on something that isn't currently interesting) — these are worth considering.
 
-👉 **Sony WF-1000XM5 Noise Cancelling Earbuds — [UK](https://www.amazon.co.uk/WF-1000XM5-Cancelling-Bluetooth-Headphones-Compatible/dp/B0C4TLFZSZ?dib=eyJ2IjoiMSJ9.pdY7_c7Yo8AmP4iDIORTF8nGJRcMYTlU6swJU6NWN2mCXNyFkGOP4llEZhb3KF7wvdxxsKfqJ9k64l7R00QXYnwIN2qnD8zFGdc54YnygrIBDZDl-ic5BQuAJd7-Xl0fQnfMias96CTgg44IePXCWu3t5F5rHDsULUd0IRr5_KZ3kvP4Mq0ZOyTRZzAO1_765n_8CQXA3IzG1FyaeUk7K4ntqj2s8QxjXgkVD81lx3E.3jQKFFNQvHTzPVPFYUqjCwgma2VrUwqEfTakU3R4Ir8&dib_tag=se&keywords=Sony%2BWH-1000XM5%2Bnoise%2Bcancelling&qid=1780990007&sr=8-1-spons&aref=phvlHWkj8i&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=loveparenti0f-21&linkId=f0db56573acbb5a40e76d5b1fec55e6e&ref_=as_li_ss_tl)**
+👉 **Sony WF-1000XM5 Noise Cancelling Earbuds**
 
 ---
 
@@ -86,6 +86,4 @@ That's the job. 💙
 
 ---
 
-*Disclosure: This post contains affiliate links. If you buy something via a link here, I earn a small commission at no extra cost to you. I only recommend things I'd actually put in my own family's hands.*
-
-*Nicky Stixx is the author of [Love, Parenting & Autism](https://www.amazon.co.uk/Love-Parenting-Autism-perspective-mother/dp/B0GN7ZH59Z?linkCode=ll2&tag=loveparenti0f-21&linkId=e1240bcdc089bdf5a27858dbca626929&ref_=as_li_ss_tl) — available in paperback and Kindle on Amazon.*
+*Nicky Stixx is the author of [Love, Parenting & Autism](https://www.amazon.co.uk/dp/B0GN7ZH59Z) — available in paperback and Kindle on Amazon.*
